@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-11-17T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="iot-api-architecture" name="От MQTT к HTTP API">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="background" value="" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=0;fontFamily=Arial;fontColor=#173449;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1600" height="900" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="От передачи данных к управлению устройством" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#173449;fontSize=44;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="56" y="33" width="1480" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Система развивается: существующая телеметрия остаётся, появляется отдельный канал настройки" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#667D88;fontSize=21;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="58" y="105" width="1450" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="oldpanel" value="" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#F9FBFC;strokeColor=#D9E5E9;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="52" y="173" width="720" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="newpanel" value="" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#F9FBFC;strokeColor=#D9E5E9;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="828" y="173" width="720" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" value="ШАГ 2" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#E9F5FA;strokeColor=#E9F5FA;strokeWidth=0;fontFamily=Arial;fontColor=#1E728B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="91" y="198" width="92" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" value="ШАГ 3" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFF4E9;strokeColor=#FFF4E9;strokeWidth=0;fontFamily=Arial;fontColor=#DC813B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="866" y="198" width="92" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="oldhead" value="Передача данных" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#173449;fontSize=31;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="94" y="239" width="630" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="newhead" value="Передача данных + управление" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#173449;fontSize=31;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="867" y="239" width="652" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="olddesc" value="Устройство сообщает о своей работе" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#667D88;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="94" y="287" width="624" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="newdesc" value="Устройство получает и применяет настройки" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#667D88;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="867" y="287" width="630" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="esp_old" value="&lt;b&gt;ESP32&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;Устройство&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#E9F5FA;strokeColor=#2386A7;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=22;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="99" y="355" width="165" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="broker_old" value="&lt;b&gt;MQTT&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;Брокер&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2386A7;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=22;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="348" y="355" width="159" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="python_old" value="&lt;b&gt;Python&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;Клиент&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2386A7;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=20;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="594" y="355" width="139" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="esp_new" value="&lt;b&gt;ESP32&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;Устройство&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#E9F5FA;strokeColor=#2386A7;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=22;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="869" y="355" width="165" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="broker_new" value="&lt;b&gt;MQTT&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;Брокер&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2386A7;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=22;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1116" y="355" width="159" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="python_new" value="&lt;b&gt;Python&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;Клиент&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2386A7;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=20;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1362" y="355" width="139" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=none;html=1;strokeColor=#2386A7;strokeWidth=3;endArrow=block;endFill=1;exitX=1;exitY=0.31;exitDx=0;exitDy=0;entryX=0;entryY=0.31;entryDx=0;entryDy=0;" edge="1" parent="1" source="esp_old" target="broker_old">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=none;html=1;strokeColor=#2386A7;strokeWidth=3;endArrow=block;endFill=1;exitX=1;exitY=0.31;entryX=0;entryY=0.31;" edge="1" parent="1" source="broker_old" target="python_old">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=none;html=1;strokeColor=#0E8E89;strokeWidth=3;endArrow=block;endFill=1;exitX=0;exitY=0.71;entryX=1;entryY=0.71;" edge="1" parent="1" source="broker_old" target="esp_old">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="" style="edgeStyle=none;html=1;strokeColor=#0E8E89;strokeWidth=3;endArrow=block;endFill=1;exitX=0;exitY=0.71;entryX=1;entryY=0.71;" edge="1" parent="1" source="python_old" target="broker_old">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="" style="edgeStyle=none;html=1;strokeColor=#2386A7;strokeWidth=3;endArrow=block;endFill=1;exitX=1;exitY=0.31;exitDx=0;exitDy=0;entryX=0;entryY=0.31;entryDx=0;entryDy=0;" edge="1" parent="1" source="esp_new" target="broker_new">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=none;html=1;strokeColor=#2386A7;strokeWidth=3;endArrow=block;endFill=1;exitX=1;exitY=0.31;entryX=0;entryY=0.31;" edge="1" parent="1" source="broker_new" target="python_new">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="" style="edgeStyle=none;html=1;strokeColor=#0E8E89;strokeWidth=3;endArrow=block;endFill=1;exitX=0;exitY=0.71;entryX=1;entryY=0.71;" edge="1" parent="1" source="broker_new" target="esp_new">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="" style="edgeStyle=none;html=1;strokeColor=#0E8E89;strokeWidth=3;endArrow=block;endFill=1;exitX=0;exitY=0.71;entryX=1;entryY=0.71;" edge="1" parent="1" source="python_new" target="broker_new">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n26" value="HB" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#1E728B;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="282" y="359" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" value="ACK" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#0E8E89;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="282" y="440" width="65" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" value="HB" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#1E728B;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="526" y="359" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" value="ACK" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#0E8E89;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="526" y="440" width="65" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" value="HB" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#1E728B;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1052" y="359" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" value="ACK" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#0E8E89;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1052" y="440" width="65" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" value="HB" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#1E728B;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1295" y="359" width="65" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n33" value="ACK" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#0E8E89;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1295" y="440" width="65" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="old_config" value="&lt;b&gt;Фиксированные настройки&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot;&gt;heartbeat = 5 с&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;config.h / прошивка&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C7D6DE;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="99" y="571" width="245" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" value="" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 5;strokeColor=#A2B3BB;strokeWidth=2;endArrow=none;exitX=0.34;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="old_config" target="esp_old">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oldfoot" value="Чтобы поменять интервал, нужно изменить код и перепрошить ESP32." style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#667D88;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="100" y="696" width="605" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="new_config" value="&lt;b&gt;Полученная конфигурация&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot;&gt;heartbeat = 10 с&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#667D88&quot; style=&quot;font-size:15px&quot;&gt;применена на ESP32&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC813B;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="866" y="572" width="227" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="fastapi" value="&lt;b&gt;FastAPI&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:17px&quot;&gt;Реестр устройств&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:17px&quot;&gt;Настройки&lt;/font&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFF4E9;strokeColor=#DC813B;strokeWidth=2;fontFamily=Arial;fontColor=#173449;fontSize=24;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1237" y="569" width="261" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" value="" style="edgeStyle=none;html=1;dashed=1;dashPattern=5 5;strokeColor=#A2B3BB;strokeWidth=2;endArrow=block;endFill=1;exitX=0.38;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="new_config" target="esp_new">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC813B;strokeWidth=3;startArrow=block;startFill=1;endArrow=block;endFill=1;exitX=0.57;exitY=1;entryX=0.49;entryY=0;" edge="1" parent="1" source="esp_new" target="fastapi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="964" y="514" />
+              <mxPoint x="1365" y="514" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e41" value="" style="edgeStyle=none;html=1;strokeColor=#DC813B;strokeWidth=3;endArrow=block;endFill=1;exitX=0;exitY=0.62;entryX=1;entryY=0.62;" edge="1" parent="1" source="fastapi" target="new_config">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="http_label" value="HTTP-запрос / ответ" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFF4E9;strokeColor=#FFF4E9;strokeWidth=0;fontFamily=Arial;fontColor=#A76230;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="479" width="260" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="config_label" value="настройки" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#A76230;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="635" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="newfoot" value="MQTT работает как прежде; HTTP добавляет регистрацию и конфигурацию." style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#667D88;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="868" y="702" width="630" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="MQTT: телеметрия и ACK       +       HTTP API: регистрация и управление настройками" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#173449;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="50" y="818" width="1500" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

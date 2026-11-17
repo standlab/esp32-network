@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-11-17T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="iot_data_formats" name="Одна информация — три формата">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="topic-tag-bg" value="" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;fillColor=#E7F7F5;strokeColor=#E7F7F5;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="59" y="36" width="131" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="topic-tag" value="IOT-КУРС" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#008E88;fontFamily=DejaVu Sans;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="77" y="44.0" width="120" height="22.5" as="geometry" />
+        </mxCell>
+        <mxCell id="main-title" value="Одна информация — три способа записи" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=43;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="58" y="77.4" width="1485" height="64.5" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Содержание одинаковое. Меняется только способ представить данные." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#526A79;fontFamily=DejaVu Sans;fontSize=21;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="60" y="148.8" width="1480" height="31.5" as="geometry" />
+        </mxCell>
+        <mxCell id="card1" value="" style="rounded=1;arcSize=4;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#D8E5EB;strokeWidth=1.7;" vertex="1" parent="1">
+          <mxGeometry x="54" y="213" width="484" height="515" as="geometry" />
+        </mxCell>
+        <mxCell id="card1-stripe" value="" style="rounded=1;arcSize=5;html=1;whiteSpace=wrap;fillColor=#008E88;strokeColor=#008E88;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="235" width="7" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="card1-title" value="Обычный текст" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=29;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="102" y="235.2" width="405" height="43.5" as="geometry" />
+        </mxCell>
+        <mxCell id="card1-desc" value="Для человека" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#526A79;fontFamily=DejaVu Sans;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="102" y="281.6" width="405" height="25.5" as="geometry" />
+        </mxCell>
+        <mxCell id="l_9" value="" style="edgeStyle=none;strokeColor=#D2E0E7;strokeWidth=1.8;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="82" y="328" as="sourcePoint" />
+            <mxPoint x="510" y="328" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="card1-body" value="" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#E7F7F5;strokeColor=#D2E0E7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="353" width="432" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="card2" value="" style="rounded=1;arcSize=4;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#D8E5EB;strokeWidth=1.7;" vertex="1" parent="1">
+          <mxGeometry x="558" y="213" width="484" height="515" as="geometry" />
+        </mxCell>
+        <mxCell id="card2-stripe" value="" style="rounded=1;arcSize=5;html=1;whiteSpace=wrap;fillColor=#2C6D9E;strokeColor=#2C6D9E;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="582" y="235" width="7" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="card2-title" value="YAML" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=29;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="606" y="235.2" width="405" height="43.5" as="geometry" />
+        </mxCell>
+        <mxCell id="card2-desc" value="Те же данные, компактно" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#526A79;fontFamily=DejaVu Sans;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="606" y="281.6" width="405" height="25.5" as="geometry" />
+        </mxCell>
+        <mxCell id="l_15" value="" style="edgeStyle=none;strokeColor=#D2E0E7;strokeWidth=1.8;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="586" y="328" as="sourcePoint" />
+            <mxPoint x="1014" y="328" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="card2-body" value="" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F8FAFC;strokeColor=#D2E0E7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="584" y="353" width="432" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="card3" value="" style="rounded=1;arcSize=4;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#D8E5EB;strokeWidth=1.7;" vertex="1" parent="1">
+          <mxGeometry x="1062" y="213" width="484" height="515" as="geometry" />
+        </mxCell>
+        <mxCell id="card3-stripe" value="" style="rounded=1;arcSize=5;html=1;whiteSpace=wrap;fillColor=#CC7934;strokeColor=#CC7934;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="1086" y="235" width="7" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="card3-title" value="JSON" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=29;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="235.2" width="405" height="43.5" as="geometry" />
+        </mxCell>
+        <mxCell id="card3-desc" value="Те же данные, со строгим синтаксисом" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#526A79;fontFamily=DejaVu Sans;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="281.6" width="405" height="25.5" as="geometry" />
+        </mxCell>
+        <mxCell id="l_21" value="" style="edgeStyle=none;strokeColor=#D2E0E7;strokeWidth=1.8;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1090" y="328" as="sourcePoint" />
+            <mxPoint x="1518" y="328" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="card3-body" value="" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F8FAFC;strokeColor=#D2E0E7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1088" y="353" width="432" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="human-line1" value="Устройство" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=24;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="103" y="385.2" width="370" height="36.0" as="geometry" />
+        </mxCell>
+        <mxCell id="human-line2" value="iot-course-node-01" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#008E88;fontFamily=DejaVu Sans;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="103" y="422.2" width="400" height="36.0" as="geometry" />
+        </mxCell>
+        <mxCell id="human-line3" value="отправляет heartbeat" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="103" y="478.4" width="395" height="34.5" as="geometry" />
+        </mxCell>
+        <mxCell id="human-line4" value="каждые 10 секунд." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="103" y="517.4" width="395" height="34.5" as="geometry" />
+        </mxCell>
+        <mxCell id="human-line5" value="Мониторинг включён." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=23;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="103" y="566.4" width="395" height="34.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yaml-416" value="device_id: iot-course-node-01" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#2C6D9E;fontFamily=DejaVu Sans Mono;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="608" y="393.2" width="402" height="28.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yaml-465" value="heartbeat_interval_s: 10" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#2C6D9E;fontFamily=DejaVu Sans Mono;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="608" y="442.2" width="402" height="28.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yaml-514" value="monitoring_enabled: true" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#2C6D9E;fontFamily=DejaVu Sans Mono;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="608" y="491.2" width="402" height="28.5" as="geometry" />
+        </mxCell>
+        <mxCell id="json-396" value="{" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans Mono;fontSize=17.5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="375.0" width="400" height="26.25" as="geometry" />
+        </mxCell>
+        <mxCell id="json-438" value="  &quot;device_id&quot;: &quot;iot-course-node-01&quot;," style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans Mono;fontSize=17.5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="417.0" width="400" height="26.25" as="geometry" />
+        </mxCell>
+        <mxCell id="json-480" value="  &quot;heartbeat_interval_s&quot;: 10," style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans Mono;fontSize=17.5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="459.0" width="400" height="26.25" as="geometry" />
+        </mxCell>
+        <mxCell id="json-522" value="  &quot;monitoring_enabled&quot;: true" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans Mono;fontSize=17.5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="501.0" width="400" height="26.25" as="geometry" />
+        </mxCell>
+        <mxCell id="json-564" value="}" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans Mono;fontSize=17.5;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="543.0" width="400" height="26.25" as="geometry" />
+        </mxCell>
+        <mxCell id="same-data-1" value="ID  ·  Интервал  ·  Мониторинг" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#637D8A;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="85" y="653.4" width="425" height="27.0" as="geometry" />
+        </mxCell>
+        <mxCell id="same-data-2" value="ID  ·  Интервал  ·  Мониторинг" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#637D8A;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="589" y="653.4" width="425" height="27.0" as="geometry" />
+        </mxCell>
+        <mxCell id="same-data-3" value="ID  ·  Интервал  ·  Мониторинг" style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#637D8A;fontFamily=DejaVu Sans;fontSize=18;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1093" y="653.4" width="425" height="27.0" as="geometry" />
+        </mxCell>
+        <mxCell id="takeaway-card" value="" style="rounded=1;arcSize=1;html=1;whiteSpace=wrap;fillColor=#E7F7F5;strokeColor=#D8E5EB;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="54" y="756" width="1492" height="109" as="geometry" />
+        </mxCell>
+        <mxCell id="takeaway-bar" value="" style="rounded=1;arcSize=5;html=1;whiteSpace=wrap;fillColor=#008E88;strokeColor=#008E88;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="777" width="7" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="takeaway-title" value="JSON — это формат записи данных, а не отдельный способ связи." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#183448;fontFamily=DejaVu Sans;fontSize=25;fontStyle=1;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="104" y="772.0" width="1370" height="37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="takeaway-sub" value="Одну и ту же конфигурацию можно хранить в файле или передавать через HTTP либо MQTT." style="text;html=0;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#526A79;fontFamily=DejaVu Sans;fontSize=20;fontStyle=0;align=left;verticalAlign=middle;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="104" y="815.0" width="1370" height="30.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
